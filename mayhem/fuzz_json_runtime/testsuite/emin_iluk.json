@@ -1,0 +1,1 @@
+{"solver":{"type":"lgmres"},"precond":{"class":"amg","coarsening":{"type":"smoothed_aggr_emin"},"relax":{"type":"iluk","k":1}}}

@@ -1,0 +1,1 @@
+{"solver":{"type":"fgmres"},"precond":{"class":"relaxation","type":"ilut","p":2}}

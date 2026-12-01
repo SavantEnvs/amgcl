@@ -1,0 +1,1 @@
+{"solver":{"type":"idrs","s":4},"precond":{"class":"amg","coarsening":{"type":"aggregation"},"relax":{"type":"chebyshev","degree":3}}}
