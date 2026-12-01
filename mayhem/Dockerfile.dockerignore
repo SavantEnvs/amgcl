@@ -1,0 +1,5 @@
+# Build outputs of mayhem/build.sh — never part of the build context (.git is kept: the image needs it).
+build-fuzz
+build-tests
+fuzz_*
+ctrf-report.json

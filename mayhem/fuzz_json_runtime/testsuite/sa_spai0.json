@@ -1,0 +1,1 @@
+{"solver":{"type":"bicgstab","maxiter":50},"precond":{"class":"amg","coarsening":{"type":"smoothed_aggregation"},"relax":{"type":"spai0"}}}

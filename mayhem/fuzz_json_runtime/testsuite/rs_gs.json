@@ -1,0 +1,1 @@
+{"solver":{"type":"gmres","M":20},"precond":{"class":"amg","coarsening":{"type":"ruge_stuben"},"relax":{"type":"gauss_seidel"}}}

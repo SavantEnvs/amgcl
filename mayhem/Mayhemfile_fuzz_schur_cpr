@@ -1,0 +1,11 @@
+project: savantenvs/amgcl
+target: fuzz_schur_cpr
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_schur_cpr/testsuite
+
+cmds:
+  - cmd: /mayhem/fuzz_schur_cpr
+    libfuzzer: true
+    timeout: 10
